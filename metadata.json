@@ -1,0 +1,5 @@
+{
+  "name": "TOFAS Programming Test System",
+  "description": "A comprehensive web application for testing students on programming concepts like variables, loops, and arrays, featuring bilingual support and randomized question pools.",
+  "requestFramePermissions": []
+}
